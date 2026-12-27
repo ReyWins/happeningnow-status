@@ -13,7 +13,7 @@
     "time": 1627,
     "timeDay": 829,
     "timeWeek": 1176,
-    "timeMonth": 1150,
+    "timeMonth": 1145,
     "timeYear": 1627,
     "dailyMinutesDown": {
       "2026-01-21": 23,
@@ -36,7 +36,7 @@
     "time": 567,
     "timeDay": 59,
     "timeWeek": 208,
-    "timeMonth": 218,
+    "timeMonth": 219,
     "timeYear": 567,
     "dailyMinutesDown": {
       "2026-01-21": 23,
@@ -107,7 +107,7 @@
     "time": 207,
     "timeDay": 152,
     "timeWeek": 191,
-    "timeMonth": 200,
+    "timeMonth": 199,
     "timeYear": 207,
     "dailyMinutesDown": {
       "2026-01-21": 22,
@@ -130,7 +130,7 @@
     "time": 194,
     "timeDay": 48,
     "timeWeek": 160,
-    "timeMonth": 217,
+    "timeMonth": 218,
     "timeYear": 194,
     "dailyMinutesDown": {
       "2026-01-30": 60,
@@ -152,7 +152,7 @@
     "time": 366,
     "timeDay": 191,
     "timeWeek": 346,
-    "timeMonth": 322,
+    "timeMonth": 317,
     "timeYear": 366,
     "dailyMinutesDown": {
       "2026-01-18": 179,
@@ -169,17 +169,17 @@
     "url": "https://www.threads.com/@happeningnownews",
     "icon": "https://icons.duckduckgo.com/ip3/www.threads.com.ico",
     "slug": "social-threads-profile",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 519,
-    "timeDay": 501,
-    "timeWeek": 412,
-    "timeMonth": 459,
-    "timeYear": 519,
+    "time": 517,
+    "timeDay": 267,
+    "timeWeek": 365,
+    "timeMonth": 436,
+    "timeYear": 517,
     "dailyMinutesDown": {}
   },
   {
@@ -196,7 +196,7 @@
     "time": 639,
     "timeDay": 282,
     "timeWeek": 385,
-    "timeMonth": 379,
+    "timeMonth": 375,
     "timeYear": 639,
     "dailyMinutesDown": {}
   },
@@ -214,7 +214,7 @@
     "time": 759,
     "timeDay": 856,
     "timeWeek": 1188,
-    "timeMonth": 1197,
+    "timeMonth": 1198,
     "timeYear": 759,
     "dailyMinutesDown": {}
   },
